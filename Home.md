@@ -1,0 +1,3 @@
+O Sphere é um software web voltado para profissionais da saúde, como nutricionistas, psicólogos e fisioterapeutas, que necessitam de uma plataforma eficiente para organização e controle de pacientes. A motivação do projeto é oferecer uma solução integrada que facilite o gerenciamento de atendimentos, armazenamento de informações e comunicação com os pacientes.
+
+O objetivo do Sphere é centralizar o controle de pacientes e suas informações de saúde, permitindo que os profissionais gerenciem seus atendimentos de forma prática e segura. O problema que o software resolve é a descentralização e falta de automação no acompanhamento dos pacientes, tornando os processos mais ágeis e organizados.
